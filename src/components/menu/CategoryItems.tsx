@@ -21,7 +21,7 @@ function CategoryItemsContent({ category, items, extras }: CategoryItemsProps) {
   const localizedCategory = localizeCategory(category, locale);
 
   return (
-    <div className="mx-auto flex h-dvh w-full max-w-mobile flex-col bg-background">
+    <div className="mx-auto flex h-viewport w-full max-w-mobile flex-col bg-background">
       <CategoryPageHeader title={localizedCategory.name} />
       <ScrollArea.Root type="scroll" className="min-h-0 flex-1">
         <ScrollArea.Viewport className="size-full">

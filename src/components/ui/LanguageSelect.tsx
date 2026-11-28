@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from 'react';
 import * as DropdownMenu from '@radix-ui/react-dropdown-menu';
 import { LOCALES, getLocale } from '../../i18n/config';
 import { useLocale } from '../../i18n/LanguageContext';
@@ -6,10 +7,33 @@ import { ChevronDownIcon } from '../icons';
 export function LanguageSelect() {
   const { locale, setLocale, translate } = useLocale();
   const current = getLocale(locale);
+  const [open, setOpen] = useState(false);
+  const openAtPointerDownRef = useRef(open);
+
+  // While the menu is open the button ignores touches, so this listens on the
+  // page and remembers whether the menu was already open when the finger went down.
+  useEffect(() => {
+    function rememberOpenOnPointerDown() {
+      openAtPointerDownRef.current = open;
+    }
+
+    document.addEventListener('pointerdown', rememberOpenOnPointerDown, true);
+    return () => document.removeEventListener('pointerdown', rememberOpenOnPointerDown, true);
+  }, [open]);
 
   return (
-    <DropdownMenu.Root>
-      <DropdownMenu.Trigger asChild>
+    <DropdownMenu.Root open={open} onOpenChange={setOpen}>
+      <DropdownMenu.Trigger
+        asChild
+        onPointerDown={() => {
+          openAtPointerDownRef.current = open;
+        }}
+        onClick={() => {
+          setOpen((currentOpen) =>
+            currentOpen === openAtPointerDownRef.current ? !currentOpen : currentOpen,
+          );
+        }}
+      >
         <button
           type="button"
           aria-label={translate('languageSelectorAria')}

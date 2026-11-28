@@ -69,7 +69,7 @@ function SearchPageContent({ categories, items, extras }: SearchPageProps) {
     matchedCategories.length > 0 || matchedItems.length > 0 || matchedExtras.length > 0;
 
   return (
-    <div className="mx-auto flex h-dvh w-full max-w-mobile flex-col bg-background">
+    <div className="mx-auto flex h-viewport w-full max-w-mobile flex-col bg-background">
       <SearchHeader value={query} onChange={setQuery} />
       <ScrollArea.Root type="scroll" className="min-h-0 flex-1">
         <ScrollArea.Viewport className="size-full">

@@ -16,7 +16,7 @@ function MenuCategoriesContent({ categories }: { categories: CategoryWithOptimiz
   const { locale, translate } = useLocale();
 
   return (
-    <div className="mx-auto flex h-dvh w-full max-w-mobile flex-col bg-background">
+    <div className="mx-auto flex h-viewport w-full max-w-mobile flex-col bg-background">
       <MenuHeader />
       <ScrollArea.Root type="scroll" className="min-h-0 flex-1">
         <ScrollArea.Viewport className="size-full">
@@ -24,7 +24,10 @@ function MenuCategoriesContent({ categories }: { categories: CategoryWithOptimiz
             {SECTIONS.map(({ type, titleKey }) => {
               const sectionCategories = categories
                 .filter((category) => category.type === type)
-                .map((category) => localizeCategory(category, locale));
+                .map((category) => localizeCategory(category, locale))
+                .sort((categoryA, categoryB) =>
+                  categoryA.name.localeCompare(categoryB.name, locale),
+                );
 
               if (sectionCategories.length === 0) {
                 return null;
