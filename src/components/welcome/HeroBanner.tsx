@@ -6,7 +6,7 @@ export function HeroBanner() {
   const { translate } = useLocale();
 
   return (
-    <div className="relative flex h-[460px] w-full flex-col justify-between overflow-hidden p-hero">
+    <div className="relative flex min-h-[180px] w-full max-h-[460px] flex-1 flex-col justify-between overflow-hidden p-hero">
       <div aria-hidden className="pointer-events-none absolute inset-0">
         <img src={heroBannerUrl} alt="" className="absolute inset-0 size-full object-cover" />
         <div className="absolute inset-0 bg-hero-overlay" />
