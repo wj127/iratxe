@@ -1,5 +1,6 @@
 import Anisette from '../assets/categories/anisette.png';
 import Gin from '../assets/categories/ginebras.png';
+import Vodka from '../assets/categories/vodkas.png';
 import Refrescos from '../assets/categories/refrescos.png';
 import Infusiones from '../assets/categories/infusiones.png';
 import Juices from '../assets/categories/juices.png';
@@ -46,7 +47,7 @@ export const CATEGORIES: Category[] = [
         name: "Ginebras",
         heading: "Gins & Botanicals",
         subtitle: "London dry, Mediterranean, and Spanish gins for copas and combinados.",
-        items_count: 5,
+        items_count: 6,
         image_url: Gin,
         type: 'drink',
     },
@@ -60,11 +61,20 @@ export const CATEGORIES: Category[] = [
         type: 'drink',
     },
     {
+        category_id: "79ef7c33-d4e9-4f0f-8498-798bdec3f8eb",
+        name: "Vodka",
+        heading: "Vodka",
+        subtitle: "Vodkas for shots, glasses, and mixed drinks.",
+        items_count: 2,
+        image_url: Vodka,
+        type: 'drink',
+    },
+    {
         category_id: "752714ec-dcbf-4db0-86da-249a82ff6259",
         name: "Infusiones",
         heading: "Tés e Infusiones",
         subtitle: "Hot infusions for a slower afternoon at the bar.",
-        items_count: 5,
+        items_count: 6,
         image_url: Infusiones,
         type: 'drink',
     },
@@ -73,7 +83,7 @@ export const CATEGORIES: Category[] = [
         name: "Zumos",
         heading: "Zumos Naturales",
         subtitle: "Fresh juices, served as they are or as mixers.",
-        items_count: 5,
+        items_count: 6,
         image_url: Juices,
         type: 'drink',
     },
@@ -82,7 +92,7 @@ export const CATEGORIES: Category[] = [
         name: "Cafés",
         heading: "Cafés de Barra",
         subtitle: "Espresso, cortados, and the house coffee ritual.",
-        items_count: 9,
+        items_count: 8,
         image_url: Coffees,
         type: 'drink',
     },

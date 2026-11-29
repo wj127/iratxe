@@ -34,6 +34,14 @@ const CATEGORY_TRANSLATIONS: Record<string, Partial<Record<StringsLocale, Catego
     it: { name: 'Bibite', heading: 'Bibite', subtitle: 'Bibite classiche e miscelatori per accompagnare ogni giro.' },
     de: { name: 'Erfrischungsgetränke', heading: 'Erfrischungsgetränke', subtitle: 'Klassische Limonaden und Filler für jede Runde.' },
   },
+  '79ef7c33-d4e9-4f0f-8498-798bdec3f8eb': {
+    es: { name: 'Vodka', heading: 'Vodkas', subtitle: 'Vodkas para chupitos, copas y combinados.' },
+    en: { name: 'Vodka', heading: 'Vodka', subtitle: 'Vodkas for shots, glasses, and mixed drinks.' },
+    eu: { name: 'Vodka', heading: 'Vodkak', subtitle: 'Txupito, kopa eta konbinatuetarako vodkak.' },
+    fr: { name: 'Vodka', heading: 'Vodkas', subtitle: 'Vodkas pour shots, verres et cocktails.' },
+    it: { name: 'Vodka', heading: 'Vodka', subtitle: 'Vodka per cicchetti, bicchieri e cocktail.' },
+    de: { name: 'Wodka', heading: 'Wodka', subtitle: 'Wodka für Shots, Gläser und Longdrinks.' },
+  },
   '752714ec-dcbf-4db0-86da-249a82ff6259': {
     es: { name: 'Infusiones', heading: 'Tés e Infusiones', subtitle: 'Infusiones calientes para una tarde tranquila en el bar.' },
     en: { name: 'Infusions', heading: 'Teas & Infusions', subtitle: 'Hot infusions for a slower afternoon at the bar.' },
@@ -160,6 +168,8 @@ const ITEM_NAME_TRANSLATIONS: Record<string, Partial<Record<StringsLocale, strin
   'c3114020-a8b5-4e30-be1e-4f1ac6cc7880': { en: 'Assorted cold cuts (large)', eu: 'Hestebete anitza (handia)', fr: 'Charcuterie variée (grande)', it: 'Salumi misti (grande)', de: 'Gemischte Wurstplatte (groß)' },
   '5b09fde8-aa6d-4cc5-b2d5-690c1de87ed9': { en: 'Assorted cold cuts (small)', eu: 'Hestebete anitza (txikia)', fr: 'Charcuterie variée (petite)', it: 'Salumi misti (piccola)', de: 'Gemischte Wurstplatte (klein)' },
   'c5e6670e-50eb-4985-86ac-3df5767a3ead': { en: 'Almogrote tapa', eu: 'Almogrote tapa', fr: "Tapa d'almogrote", it: 'Tapa di almogrote', de: 'Almogrote-Tapa' },
+  '10460a4a-2c4d-453d-887f-22df608578e1': { en: 'Puerto de Indias Strawberry', eu: 'Puerto de Indias Marrubi', fr: 'Puerto de Indias Fraise', it: 'Puerto de Indias Fragola', de: 'Puerto de Indias Erdbeere' },
+  '26be277a-1cab-4be7-8466-ad8c2004ff11': { en: 'Apple', eu: 'Sagarra', fr: 'Pomme', it: 'Mela', de: 'Apfel' },
 };
 
 // Keyed by modifier_id; Spanish falls back to the base data.
