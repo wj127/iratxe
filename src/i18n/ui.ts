@@ -27,6 +27,9 @@ export type UIStringKey =
   | 'resultsExtras'
   | 'dailyTitle'
   | 'dailyText'
+  | 'bocadillosDailyTitle'
+  | 'bocadillosDailyText'
+  | 'variablePrice'
   | 'languageSelectorAria';
 
 type UIStrings = Record<UIStringKey, string>;
@@ -35,7 +38,7 @@ const UI_STRINGS: Record<LocaleCode, UIStrings> = {
   es: {
     welcomeSubtitle: 'Taberna Euskalduna en el Atlántico',
     welcomeDescription:
-      'Pintxos vascos tradicionales, cervezas artesanas canarias y vinos seleccionados con brisa del Atlántico.',
+      'Disfruta con nosotros de una experiencia Canaria-Vasca única en el maravilloso pueblo de Hermigua.',
     ctaSeeMenu: 'Ver la carta',
     heroTagline: 'Alma vasca, espíritu isleño',
     searchButtonAria: 'Buscar',
@@ -60,12 +63,16 @@ const UI_STRINGS: Record<LocaleCode, UIStrings> = {
     resultsExtras: 'Extras',
     dailyTitle: 'Recomendación del Día',
     dailyText: 'Prueba nuestras IPAs artesanas locales con croquetas de bacalao.',
+    bocadillosDailyTitle: 'Bocadillo del día',
+    bocadillosDailyText:
+      '¡Pregunta por nuestro bocadillo del día! Solemos tener lomo adobado, pollo, tortilla y más.',
+    variablePrice: 'Precio variable',
     languageSelectorAria: 'Cambiar idioma',
   },
   eu: {
     welcomeSubtitle: 'Taberna Euskalduna Atlantikoan',
     welcomeDescription:
-      'Euskal pintxo tradizionalak, Kanariar garagardo artisau bikainak eta ozeanoko haizearekin hautatutako ardoak.',
+      'Gozatu gurekin Kanariar-Euskal esperientzia paregabe batez Hermiguako herri zoragarrian.',
     ctaSeeMenu: 'Ikusi karta',
     heroTagline: 'Euskal arima, uharteko izpiritua',
     searchButtonAria: 'Bilatu',
@@ -90,12 +97,16 @@ const UI_STRINGS: Record<LocaleCode, UIStrings> = {
     resultsExtras: 'Gehigarriak',
     dailyTitle: 'Eguneko Gomendioa',
     dailyText: 'Probatu gure tokiko IPA artisauak bakailao-kroketekin.',
+    bocadillosDailyTitle: 'Eguneko ogitartekoa',
+    bocadillosDailyText:
+      'Galdetu eguneko ogitartekoaz! Normalean solomo marinatua, oilaskoa, tortilla eta gehiago izaten ditugu.',
+    variablePrice: 'Prezio aldakorra',
     languageSelectorAria: 'Aldatu hizkuntza',
   },
   en: {
     welcomeSubtitle: 'Basque Tavern on the Atlantic',
     welcomeDescription:
-      'Traditional Basque pintxos, premium local Canarian craft beers, and selected wines with ocean breezes.',
+      'Enjoy with us a unique Canarian-Basque experience in the wonderful village of Hermigua.',
     ctaSeeMenu: 'See menu',
     heroTagline: 'Basque soul, island spirit',
     searchButtonAria: 'Search',
@@ -120,12 +131,16 @@ const UI_STRINGS: Record<LocaleCode, UIStrings> = {
     resultsExtras: 'Extras',
     dailyTitle: 'Daily Recommendation',
     dailyText: 'Try our local craft IPAs paired with cod croquettes.',
+    bocadillosDailyTitle: 'Sandwich of the day',
+    bocadillosDailyText:
+      'Ask about our sandwich of the day! We usually have marinated pork loin, chicken, Spanish omelette, and more.',
+    variablePrice: 'Variable price',
     languageSelectorAria: 'Change language',
   },
   ga: {
     welcomeSubtitle: 'Tábhairne Bhascach ar an Atlantach',
     welcomeDescription:
-      'Pintxos traidisiúnta Bascacha, beoir cheardaíochta áitiúil den scoth ó na hOileáin Chanáracha, agus fíonta roghnaithe le gaoth na farraige.',
+      'Bain sult linn as eispéireas uathúil Canárach-Bascach i sráidbhaile iontach Hermigua.',
     ctaSeeMenu: 'Féach ar an mbiachlár',
     heroTagline: 'Anam Bascach, spiorad oileáin',
     searchButtonAria: 'Cuardaigh',
@@ -150,12 +165,16 @@ const UI_STRINGS: Record<LocaleCode, UIStrings> = {
     resultsExtras: 'Breiseáin',
     dailyTitle: 'Moladh an Lae',
     dailyText: 'Bain triail as ár mbeoracha IPA ceardaíochta áitiúla in éineacht le crocóga troisc.',
+    bocadillosDailyTitle: 'Ceapaire an lae',
+    bocadillosDailyText:
+      'Fiafraigh faoinár gceapaire an lae! De ghnáth bíonn lóin mhairínithe, sicín, tortilla agus tuilleadh againn.',
+    variablePrice: 'Praghas athraitheach',
     languageSelectorAria: 'Athraigh an teanga',
   },
   fr: {
     welcomeSubtitle: "Taverne Basque sur l'Atlantique",
     welcomeDescription:
-      "Pintxos basques traditionnels, bières artisanales canariennes premium et vins sélectionnés avec la brise de l'océan.",
+      "Profitez avec nous d'une expérience canarienne-basque unique dans le merveilleux village d'Hermigua.",
     ctaSeeMenu: 'Voir la carte',
     heroTagline: 'Âme basque, esprit insulaire',
     searchButtonAria: 'Rechercher',
@@ -180,12 +199,16 @@ const UI_STRINGS: Record<LocaleCode, UIStrings> = {
     resultsExtras: 'Suppléments',
     dailyTitle: 'Recommandation du Jour',
     dailyText: 'Essayez nos IPA artisanales locales accompagnées de croquettes de morue.',
+    bocadillosDailyTitle: 'Sandwich du jour',
+    bocadillosDailyText:
+      'Demandez notre sandwich du jour ! Nous avons souvent de la longe de porc marinée, du poulet, de la tortilla, et bien d’autres.',
+    variablePrice: 'Prix variable',
     languageSelectorAria: 'Changer de langue',
   },
   it: {
     welcomeSubtitle: "Taverna Basca sull'Atlantico",
     welcomeDescription:
-      "Pintxos baschi tradizionali, birre artigianali canarie di qualità e vini selezionati con la brezza dell'oceano.",
+      "Goditi con noi un'esperienza canario-basca unica nel meraviglioso paese di Hermigua.",
     ctaSeeMenu: 'Vedi il menu',
     heroTagline: 'Anima basca, spirito isolano',
     searchButtonAria: 'Cerca',
@@ -210,12 +233,16 @@ const UI_STRINGS: Record<LocaleCode, UIStrings> = {
     resultsExtras: 'Extra',
     dailyTitle: 'Consiglio del Giorno',
     dailyText: 'Prova le nostre IPA artigianali locali con crocchette di baccalà.',
+    bocadillosDailyTitle: 'Panino del giorno',
+    bocadillosDailyText:
+      'Chiedi del nostro panino del giorno! Di solito abbiamo lonza marinata, pollo, frittata e altro.',
+    variablePrice: 'Prezzo variabile',
     languageSelectorAria: 'Cambia lingua',
   },
   de: {
     welcomeSubtitle: 'Baskische Taverne am Atlantik',
     welcomeDescription:
-      'Traditionelle baskische Pintxos, erstklassige kanarische Craft-Biere und ausgewählte Weine mit Meeresbrise.',
+      'Genieße mit uns ein einzigartiges kanarisch-baskisches Erlebnis im wunderbaren Dorf Hermigua.',
     ctaSeeMenu: 'Zur Speisekarte',
     heroTagline: 'Baskische Seele, Inselgeist',
     searchButtonAria: 'Suchen',
@@ -240,6 +267,10 @@ const UI_STRINGS: Record<LocaleCode, UIStrings> = {
     resultsExtras: 'Extras',
     dailyTitle: 'Tagesempfehlung',
     dailyText: 'Probiere unsere lokalen Craft-IPAs mit Kabeljau-Kroketten.',
+    bocadillosDailyTitle: 'Sandwich des Tages',
+    bocadillosDailyText:
+      'Frag nach unserem Sandwich des Tages! Meist gibt es mariniertes Schweinefilet, Hähnchen, Tortilla und mehr.',
+    variablePrice: 'Variabler Preis',
     languageSelectorAria: 'Sprache ändern',
   },
 };

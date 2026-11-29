@@ -4438,65 +4438,6 @@ export const ITEMS: Item[] = [
         "sell_online": true
     },
     {
-        "item_id": "708bc056-b612-4bbf-858c-c3b7c72a79b5",
-        "name": "Lomo adobado",
-        "category_ids": [
-            "712594ad-1032-4842-b8cc-59dd15f70768"
-        ],
-        "image_urls": [],
-        "options": [],
-        "type": "ITEM",
-        "variants": [
-            {
-                "variant_id": "e867ac0e-db41-422b-85e5-ffac5aefb12a",
-                "price_type": "FIXED",
-                "price": {
-                    "amount": {
-                        "currency": "EUR",
-                        "value": 400
-                    },
-                    "amount_net": {
-                        "currency": "EUR",
-                        "value": 400
-                    },
-                    "amount_gross": {
-                        "currency": "EUR",
-                        "value": 400
-                    },
-                    "tax_included": true
-                },
-                "options": [],
-                "name": "Entero"
-            },
-            {
-                "variant_id": "bbfa3306-7d2a-42db-8d64-9edc15b8a054",
-                "price_type": "FIXED",
-                "price": {
-                    "amount": {
-                        "currency": "EUR",
-                        "value": 250
-                    },
-                    "amount_net": {
-                        "currency": "EUR",
-                        "value": 250
-                    },
-                    "amount_gross": {
-                        "currency": "EUR",
-                        "value": 250
-                    },
-                    "tax_included": true
-                },
-                "options": [],
-                "name": "Medio"
-            }
-        ],
-        "variants_count": 2,
-        "description": "",
-        "reporting_category_id": "712594ad-1032-4842-b8cc-59dd15f70768",
-        "unit_id": "each.each",
-        "sell_online": true
-    },
-    {
         "item_id": "3390bd2e-fc54-47bb-a3c8-ae4a0c7d8c5c",
         "name": "Lomo ibérico",
         "category_ids": [
@@ -5371,65 +5312,6 @@ export const ITEMS: Item[] = [
         "variants_count": 1,
         "description": "",
         "reporting_category_id": "671790c1-3550-46fd-bd6a-88b03b33b87b",
-        "unit_id": "each.each",
-        "sell_online": true
-    },
-    {
-        "item_id": "823f6afe-deb2-4d83-9d9b-8b5db93ae24e",
-        "name": "Pollo",
-        "category_ids": [
-            "712594ad-1032-4842-b8cc-59dd15f70768"
-        ],
-        "image_urls": [],
-        "options": [],
-        "type": "ITEM",
-        "variants": [
-            {
-                "variant_id": "b9ff0b43-3df6-4a74-95a5-23fd0e32ae50",
-                "price_type": "FIXED",
-                "price": {
-                    "amount": {
-                        "currency": "EUR",
-                        "value": 400
-                    },
-                    "amount_net": {
-                        "currency": "EUR",
-                        "value": 400
-                    },
-                    "amount_gross": {
-                        "currency": "EUR",
-                        "value": 400
-                    },
-                    "tax_included": true
-                },
-                "options": [],
-                "name": "Entero"
-            },
-            {
-                "variant_id": "46ceb321-c5b1-40ac-85d6-1a82d6ea19c8",
-                "price_type": "FIXED",
-                "price": {
-                    "amount": {
-                        "currency": "EUR",
-                        "value": 250
-                    },
-                    "amount_net": {
-                        "currency": "EUR",
-                        "value": 250
-                    },
-                    "amount_gross": {
-                        "currency": "EUR",
-                        "value": 250
-                    },
-                    "tax_included": true
-                },
-                "options": [],
-                "name": "Medio"
-            }
-        ],
-        "variants_count": 2,
-        "description": "",
-        "reporting_category_id": "712594ad-1032-4842-b8cc-59dd15f70768",
         "unit_id": "each.each",
         "sell_online": true
     },
@@ -6573,15 +6455,15 @@ export const ITEMS: Item[] = [
                 "price": {
                     "amount": {
                         "currency": "EUR",
-                        "value": 400
+                        "value": 500
                     },
                     "amount_net": {
                         "currency": "EUR",
-                        "value": 400
+                        "value": 500
                     },
                     "amount_gross": {
                         "currency": "EUR",
-                        "value": 400
+                        "value": 500
                     },
                     "tax_included": true
                 },
@@ -6594,15 +6476,15 @@ export const ITEMS: Item[] = [
                 "price": {
                     "amount": {
                         "currency": "EUR",
-                        "value": 200
+                        "value": 300
                     },
                     "amount_net": {
                         "currency": "EUR",
-                        "value": 200
+                        "value": 300
                     },
                     "amount_gross": {
                         "currency": "EUR",
-                        "value": 200
+                        "value": 300
                     },
                     "tax_included": true
                 },
@@ -6618,9 +6500,9 @@ export const ITEMS: Item[] = [
     },
     {
         "item_id": "ea274145-05c9-4640-8195-6e17d706a1c1",
-        "name": "Tapa tortilla ",
+        "name": "Tapa tortilla",
         "category_ids": [
-            "712594ad-1032-4842-b8cc-59dd15f70768"
+            "77f4e454-e58b-4c22-8237-6d6924cd812d"
         ],
         "image_urls": [],
         "options": [],
@@ -6650,7 +6532,7 @@ export const ITEMS: Item[] = [
         ],
         "variants_count": 1,
         "description": "",
-        "reporting_category_id": "712594ad-1032-4842-b8cc-59dd15f70768",
+        "reporting_category_id": "77f4e454-e58b-4c22-8237-6d6924cd812d",
         "unit_id": "each.each",
         "sell_online": true
     },
@@ -7039,65 +6921,6 @@ export const ITEMS: Item[] = [
         "variants_count": 1,
         "description": "",
         "reporting_category_id": "ccf14ca7-b26f-4392-b015-bb7c2a433928",
-        "unit_id": "each.each",
-        "sell_online": true
-    },
-    {
-        "item_id": "e0411108-2cd5-4aa0-81bf-d08d1fc5c49d",
-        "name": "Tortilla",
-        "category_ids": [
-            "712594ad-1032-4842-b8cc-59dd15f70768"
-        ],
-        "image_urls": [],
-        "options": [],
-        "type": "ITEM",
-        "variants": [
-            {
-                "variant_id": "0018d325-cfb8-41c7-9034-9d342d1bd5b4",
-                "price_type": "FIXED",
-                "price": {
-                    "amount": {
-                        "currency": "EUR",
-                        "value": 400
-                    },
-                    "amount_net": {
-                        "currency": "EUR",
-                        "value": 400
-                    },
-                    "amount_gross": {
-                        "currency": "EUR",
-                        "value": 400
-                    },
-                    "tax_included": true
-                },
-                "options": [],
-                "name": "Entero "
-            },
-            {
-                "variant_id": "4766ed88-f2a5-4cc9-b656-acb41bfff252",
-                "price_type": "FIXED",
-                "price": {
-                    "amount": {
-                        "currency": "EUR",
-                        "value": 250
-                    },
-                    "amount_net": {
-                        "currency": "EUR",
-                        "value": 250
-                    },
-                    "amount_gross": {
-                        "currency": "EUR",
-                        "value": 250
-                    },
-                    "tax_included": true
-                },
-                "options": [],
-                "name": "Medio"
-            }
-        ],
-        "variants_count": 2,
-        "description": "",
-        "reporting_category_id": "712594ad-1032-4842-b8cc-59dd15f70768",
         "unit_id": "each.each",
         "sell_online": true
     },

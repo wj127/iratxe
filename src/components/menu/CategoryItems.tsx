@@ -6,6 +6,7 @@ import { localizeCategory } from '../../i18n/content';
 import { LanguageProvider, useLocale } from '../../i18n/LanguageContext';
 import { CategoryPageHeader } from './CategoryPageHeader';
 import { CategoryExtras } from './CategoryExtras';
+import { DailyRecommendation } from './DailyRecommendation';
 import { MenuItemRow } from './MenuItemRow';
 import type { Extra } from '../../constants/extras';
 
@@ -26,6 +27,12 @@ function CategoryItemsContent({ category, items, extras }: CategoryItemsProps) {
       <ScrollArea.Root type="scroll" className="min-h-0 flex-1">
         <ScrollArea.Viewport className="size-full">
           <div className="flex flex-col gap-content p-page">
+            {isBocadillos ? (
+              <DailyRecommendation
+                titleKey="bocadillosDailyTitle"
+                textKey="bocadillosDailyText"
+              />
+            ) : null}
             <div className="flex flex-col gap-element-sm">
               <h1 className="font-display text-page-title font-bold text-foreground">
                 {localizedCategory.heading}
