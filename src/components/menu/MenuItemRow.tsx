@@ -3,14 +3,25 @@ import { localizeItem } from '../../i18n/content';
 import { useLocale } from '../../i18n/LanguageContext';
 import { formatEuro } from '../../utils/helpers';
 
+type ItemVariant = Item['variants'][number];
+
+function formatVariantPrice(variant: ItemVariant, variablePriceLabel: string) {
+  if (variant.price_type === 'VARIABLE') {
+    return variablePriceLabel;
+  }
+
+  return formatEuro(variant.price.amount.value);
+}
+
 type MenuItemRowProps = {
   item: Item;
   isBocadillos: boolean;
 };
 
 export function MenuItemRow({ item: baseItem, isBocadillos }: MenuItemRowProps) {
-  const { locale } = useLocale();
+  const { locale, translate } = useLocale();
   const item = localizeItem(baseItem, locale);
+  const variablePriceLabel = translate('variablePrice');
   const description = item.description.trim();
 
   const header = (
@@ -36,7 +47,7 @@ export function MenuItemRow({ item: baseItem, isBocadillos }: MenuItemRowProps) 
                 {variant.name.trim()}
               </span>
               <span className="font-ui text-price font-bold text-brand">
-                {formatEuro(variant.price.amount.value)}
+                {formatVariantPrice(variant, variablePriceLabel)}
               </span>
             </li>
           ))}
@@ -60,7 +71,7 @@ export function MenuItemRow({ item: baseItem, isBocadillos }: MenuItemRowProps) 
                 </span>
               ) : null}
               <span className="font-ui text-price font-bold text-brand">
-                {formatEuro(variant.price.amount.value)}
+                {formatVariantPrice(variant, variablePriceLabel)}
               </span>
             </div>
           );
