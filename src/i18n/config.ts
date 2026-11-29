@@ -8,17 +8,11 @@ import germanyFlagUrl from '../assets/flag-for-flag-germany.svg?url';
 
 export type LocaleCode = 'es' | 'eu' | 'en' | 'ga' | 'fr' | 'it' | 'de';
 
-// Locales that carry their own set of translations. `ga` intentionally reuses
-// the English strings/content, so it is not part of this union.
-export type StringsLocale = 'es' | 'eu' | 'en' | 'fr' | 'it' | 'de';
-
 export type Locale = {
   code: LocaleCode;
   nativeName: string;
   flagUrl: string;
   flagAlt: string;
-  // When set, the locale reuses another locale's translations.
-  alias?: StringsLocale;
 };
 
 export const DEFAULT_LOCALE: LocaleCode = 'es';
@@ -29,7 +23,7 @@ export const LOCALES: Locale[] = [
   { code: 'es', nativeName: 'Español', flagUrl: canaryFlagUrl, flagAlt: 'Bandera de Canarias' },
   { code: 'eu', nativeName: 'Euskara', flagUrl: basqueFlagUrl, flagAlt: 'Euskal Herriko bandera' },
   { code: 'en', nativeName: 'English', flagUrl: ukFlagUrl, flagAlt: 'Flag of the United Kingdom' },
-  { code: 'ga', nativeName: 'Gaeilge', flagUrl: irelandFlagUrl, flagAlt: 'Bratach na hÉireann', alias: 'en' },
+  { code: 'ga', nativeName: 'Gaeilge', flagUrl: irelandFlagUrl, flagAlt: 'Bratach na hÉireann' },
   { code: 'fr', nativeName: 'Français', flagUrl: franceFlagUrl, flagAlt: 'Drapeau de la France' },
   { code: 'it', nativeName: 'Italiano', flagUrl: italyFlagUrl, flagAlt: "Bandiera d'Italia" },
   { code: 'de', nativeName: 'Deutsch', flagUrl: germanyFlagUrl, flagAlt: 'Flagge Deutschlands' },
@@ -43,12 +37,6 @@ export function getLocale(code: LocaleCode): Locale {
 
 function isSupportedLocale(value: string): value is LocaleCode {
   return LOCALE_BY_CODE.has(value as LocaleCode);
-}
-
-// Resolves which translation set a locale should use (applies aliases, e.g. ga -> en).
-export function resolveStringsLocale(code: LocaleCode): StringsLocale {
-  const locale = getLocale(code);
-  return locale.alias ?? (code as StringsLocale);
 }
 
 function matchBrowserLanguage(languages: readonly string[]): LocaleCode | null {

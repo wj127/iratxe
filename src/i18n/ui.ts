@@ -1,4 +1,4 @@
-import { resolveStringsLocale, type LocaleCode, type StringsLocale } from './config';
+import type { LocaleCode } from './config';
 
 export type UIStringKey =
   | 'welcomeSubtitle'
@@ -31,7 +31,7 @@ export type UIStringKey =
 
 type UIStrings = Record<UIStringKey, string>;
 
-const UI_STRINGS: Record<StringsLocale, UIStrings> = {
+const UI_STRINGS: Record<LocaleCode, UIStrings> = {
   es: {
     welcomeSubtitle: 'Taberna Euskalduna en el Atlántico',
     welcomeDescription:
@@ -121,6 +121,36 @@ const UI_STRINGS: Record<StringsLocale, UIStrings> = {
     dailyTitle: 'Daily Recommendation',
     dailyText: 'Try our local craft IPAs paired with cod croquettes.',
     languageSelectorAria: 'Change language',
+  },
+  ga: {
+    welcomeSubtitle: 'Tábhairne Bhascach ar an Atlantach',
+    welcomeDescription:
+      'Pintxos traidisiúnta Bascacha, beoir cheardaíochta áitiúil den scoth ó na hOileáin Chanáracha, agus fíonta roghnaithe le gaoth na farraige.',
+    ctaSeeMenu: 'Féach ar an mbiachlár',
+    heroTagline: 'Anam Bascach, spiorad oileáin',
+    searchButtonAria: 'Cuardaigh',
+    backAria: 'Ar ais chuig an mbiachlár',
+    searchPlaceholder: 'Cuardaigh sa mbiachlár...',
+    searchInputAria: 'Cuardaigh sa mbiachlár',
+    sectionDrinks: 'Deochanna',
+    sectionFood: 'Bia',
+    sectionOther: 'Eile',
+    typeDrink: 'Deochanna',
+    typeFood: 'Bia',
+    typeOther: 'Eile',
+    itemsLabel: 'míreanna',
+    emptyCategory: 'Níl aon mhír sa gcatagóir seo.',
+    extrasTitle: 'Breiseáin',
+    extrasSubtitle: 'Cuir leis cibé rud is mian leat ar tháille bheag bhreise.',
+    extraTag: 'Breise',
+    searchHint: 'Clóscríobh chun catagóirí, míreanna agus breiseáin a chuardach.',
+    searchNoResults: 'Níl aon toradh ar “{query}”.',
+    resultsCategories: 'Catagóirí',
+    resultsItems: 'Míreanna',
+    resultsExtras: 'Breiseáin',
+    dailyTitle: 'Moladh an Lae',
+    dailyText: 'Bain triail as ár mbeoracha IPA ceardaíochta áitiúla in éineacht le crocóga troisc.',
+    languageSelectorAria: 'Athraigh an teanga',
   },
   fr: {
     welcomeSubtitle: "Taverne Basque sur l'Atlantique",
@@ -219,8 +249,7 @@ export function translate(
   key: UIStringKey,
   params?: Record<string, string | number>,
 ): string {
-  const stringsLocale = resolveStringsLocale(locale);
-  const template = UI_STRINGS[stringsLocale][key];
+  const template = UI_STRINGS[locale][key];
 
   if (!params) {
     return template;

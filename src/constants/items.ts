@@ -3759,7 +3759,7 @@ export const ITEMS: Item[] = [
         "item_id": "44bea227-afd6-4909-bdd8-6b146e4e9c65",
         "name": "Infusion frutos del bosque",
         "category_ids": [
-            "c401cc02-a403-4111-92a4-404dee62af7a"
+            "752714ec-dcbf-4db0-86da-249a82ff6259"
         ],
         "image_urls": [
             "https://images.sumup.com/img_1WMD5GWTBM9HQ99FDDDRPCRXCZ"
@@ -3791,7 +3791,7 @@ export const ITEMS: Item[] = [
         ],
         "variants_count": 1,
         "description": "",
-        "reporting_category_id": "c401cc02-a403-4111-92a4-404dee62af7a",
+        "reporting_category_id": "752714ec-dcbf-4db0-86da-249a82ff6259",
         "unit_id": "each.each",
         "sell_online": true
     },
@@ -7405,5 +7405,289 @@ export const ITEMS: Item[] = [
         "reporting_category_id": "aeca112e-9718-4612-80a3-544609c01f0d",
         "unit_id": "each.each",
         "sell_online": true
-    }
+    },
+    {
+        "item_id": "b4d25d66-727d-4c9e-a47c-ccf234e54295",
+        "name": "Absolute",
+        "category_ids": [
+            "79ef7c33-d4e9-4f0f-8498-798bdec3f8eb"
+        ],
+        "image_urls": [
+            "https://images.sumup.com/img_7E79PQ8HVB9MTR1W6RQ7XRFGF7"
+        ],
+        "options": [],
+        "type": "ITEM",
+        "variants": [
+            {
+                "variant_id": "fa1e2913-e1d6-4b87-9f63-d838f9c057a9",
+                "price_type": "FIXED",
+                "price": {
+                    "amount": {
+                        "currency": "EUR",
+                        "value": 200
+                    },
+                    "amount_net": {
+                        "currency": "EUR",
+                        "value": 165
+                    },
+                    "amount_gross": {
+                        "currency": "EUR",
+                        "value": 200
+                    },
+                    "tax_included": true
+                },
+                "options": [],
+                "name": "Chupito"
+            },
+            {
+                "variant_id": "47bc7457-ac9a-44a6-9c80-22e0412148ef",
+                "price_type": "FIXED",
+                "price": {
+                    "amount": {
+                        "currency": "EUR",
+                        "value": 350
+                    },
+                    "amount_net": {
+                        "currency": "EUR",
+                        "value": 289
+                    },
+                    "amount_gross": {
+                        "currency": "EUR",
+                        "value": 350
+                    },
+                    "tax_included": true
+                },
+                "options": [],
+                "name": "Copa"
+            },
+            {
+                "variant_id": "f3e20094-05ac-4fc0-b3fe-3d0eff0274a4",
+                "price_type": "FIXED",
+                "price": {
+                    "amount": {
+                        "currency": "EUR",
+                        "value": 450
+                    },
+                    "amount_net": {
+                        "currency": "EUR",
+                        "value": 372
+                    },
+                    "amount_gross": {
+                        "currency": "EUR",
+                        "value": 450
+                    },
+                    "tax_included": true
+                },
+                "options": [],
+                "name": "Combinado"
+            }
+        ],
+        "variants_count": 3,
+        "description": "",
+        "reporting_category_id": "79ef7c33-d4e9-4f0f-8498-798bdec3f8eb",
+        "unit_id": "volume.centilitre",
+        "sell_online": true
+    },
+    {
+        "item_id": "68c52a59-8255-46a9-9d96-8fc4314e7c94",
+        "name": "Moskovskaya",
+        "category_ids": [
+            "79ef7c33-d4e9-4f0f-8498-798bdec3f8eb"
+        ],
+        "image_urls": [
+            "https://images.sumup.com/img_5N6A9RJW828KZ8BKPE373F7FXP"
+        ],
+        "options": [],
+        "type": "ITEM",
+        "variants": [
+            {
+                "variant_id": "987904b0-abb8-4d22-8127-60c21dc43e1e",
+                "price_type": "FIXED",
+                "price": {
+                    "amount": {
+                        "currency": "EUR",
+                        "value": 150
+                    },
+                    "amount_net": {
+                        "currency": "EUR",
+                        "value": 124
+                    },
+                    "amount_gross": {
+                        "currency": "EUR",
+                        "value": 150
+                    },
+                    "tax_included": true
+                },
+                "options": [],
+                "name": "Chupito"
+            },
+            {
+                "variant_id": "6c095d10-afea-49f7-a11a-0a4de4564e3d",
+                "price_type": "FIXED",
+                "price": {
+                    "amount": {
+                        "currency": "EUR",
+                        "value": 250
+                    },
+                    "amount_net": {
+                        "currency": "EUR",
+                        "value": 207
+                    },
+                    "amount_gross": {
+                        "currency": "EUR",
+                        "value": 250
+                    },
+                    "tax_included": true
+                },
+                "options": [],
+                "name": "Copa"
+            },
+            {
+                "variant_id": "949e08a6-f6b9-441f-b963-3a590f8404f3",
+                "price_type": "FIXED",
+                "price": {
+                    "amount": {
+                        "currency": "EUR",
+                        "value": 360
+                    },
+                    "amount_net": {
+                        "currency": "EUR",
+                        "value": 298
+                    },
+                    "amount_gross": {
+                        "currency": "EUR",
+                        "value": 360
+                    },
+                    "tax_included": true
+                },
+                "options": [],
+                "name": "Combinado"
+            }
+        ],
+        "variants_count": 3,
+        "description": "",
+        "reporting_category_id": "79ef7c33-d4e9-4f0f-8498-798bdec3f8eb",
+        "unit_id": "volume.centilitre",
+        "sell_online": true
+    },
+    {
+        "item_id": "10460a4a-2c4d-453d-887f-22df608578e1",
+        "name": "Puerto de Indias Fresa",
+        "category_ids": [
+            "f5b37c7c-c84f-471e-8f03-3b2afbf7c956"
+        ],
+        "image_urls": [
+            "https://images.sumup.com/img_5754DH0WX19DVS6XR1G4MJJXKK"
+        ],
+        "options": [],
+        "type": "ITEM",
+        "variants": [
+            {
+                "variant_id": "417f454e-eaae-4007-8da3-40a85525f4f3",
+                "price_type": "FIXED",
+                "price": {
+                    "amount": {
+                        "currency": "EUR",
+                        "value": 200
+                    },
+                    "amount_net": {
+                        "currency": "EUR",
+                        "value": 165
+                    },
+                    "amount_gross": {
+                        "currency": "EUR",
+                        "value": 200
+                    },
+                    "tax_included": true
+                },
+                "options": [],
+                "name": "Chupito"
+            },
+            {
+                "variant_id": "5b902836-15af-4acf-8776-0bd38c8e643e",
+                "price_type": "FIXED",
+                "price": {
+                    "amount": {
+                        "currency": "EUR",
+                        "value": 350
+                    },
+                    "amount_net": {
+                        "currency": "EUR",
+                        "value": 289
+                    },
+                    "amount_gross": {
+                        "currency": "EUR",
+                        "value": 350
+                    },
+                    "tax_included": true
+                },
+                "options": [],
+                "name": "Copa"
+            },
+            {
+                "variant_id": "d23536d0-4752-4d95-ad2c-d5aec5d1c36a",
+                "price_type": "FIXED",
+                "price": {
+                    "amount": {
+                        "currency": "EUR",
+                        "value": 500
+                    },
+                    "amount_net": {
+                        "currency": "EUR",
+                        "value": 413
+                    },
+                    "amount_gross": {
+                        "currency": "EUR",
+                        "value": 500
+                    },
+                    "tax_included": true
+                },
+                "options": [],
+                "name": "Combinado"
+            }
+        ],
+        "variants_count": 3,
+        "description": "",
+        "reporting_category_id": "f5b37c7c-c84f-471e-8f03-3b2afbf7c956",
+        "unit_id": "volume.centilitre",
+        "sell_online": true
+    },
+    {
+        "item_id": "26be277a-1cab-4be7-8466-ad8c2004ff11",
+        "name": "Manzana",
+        "category_ids": [
+            "671790c1-3550-46fd-bd6a-88b03b33b87b"
+        ],
+        "image_urls": [],
+        "options": [],
+        "type": "ITEM",
+        "variants": [
+            {
+                "variant_id": "bcf2a1bd-f8f8-4c2e-93a9-d9f1fb82a8a3",
+                "price_type": "FIXED",
+                "price": {
+                    "amount": {
+                        "currency": "EUR",
+                        "value": 140
+                    },
+                    "amount_net": {
+                        "currency": "EUR",
+                        "value": 116
+                    },
+                    "amount_gross": {
+                        "currency": "EUR",
+                        "value": 140
+                    },
+                    "tax_included": true
+                },
+                "options": [],
+                "name": ""
+            }
+        ],
+        "variants_count": 1,
+        "description": "",
+        "reporting_category_id": "671790c1-3550-46fd-bd6a-88b03b33b87b",
+        "unit_id": "each.each",
+        "sell_online": true
+    },
 ];
